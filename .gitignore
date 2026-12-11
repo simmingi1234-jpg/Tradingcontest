@@ -1,11 +1,43 @@
+# Python 환경 및 캐시
 /.venv/
 /.python/
 /.uv-cache/
-/.cache/
-/.venv.pre-migration/
-/data/
-/logs/
-/models/
-/reports/*.sqlite*
 __pycache__/
 *.py[cod]
+
+# API 키 및 인증 정보
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# 데이터베이스 및 거래 기록
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.log
+
+# 실제 수집 데이터
+/data/
+/logs/
+
+# 개발 환경
+.vscode/
+.idea/
+
+# 운영체제
+.DS_Store
+Thumbs.db
+
+# 추가 캐시 및 이전 가상환경
+/.cache/
+/.venv.pre-migration/
+
+# 학습된 모델
+/models/
