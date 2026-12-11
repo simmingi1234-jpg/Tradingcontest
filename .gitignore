@@ -1,0 +1,11 @@
+/.venv/
+/.python/
+/.uv-cache/
+/.cache/
+/.venv.pre-migration/
+/data/
+/logs/
+/models/
+/reports/*.sqlite*
+__pycache__/
+*.py[cod]

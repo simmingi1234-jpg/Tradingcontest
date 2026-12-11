@@ -1,0 +1,12 @@
+{
+  "market": "SYNTHETIC-OHLCV",
+  "interval": "1h",
+  "origin": "synthetic",
+  "rows": 60,
+  "accepted": 60,
+  "duplicates": 0,
+  "issues": [],
+  "gaps": [],
+  "minimum": 2,
+  "valid": true
+}
